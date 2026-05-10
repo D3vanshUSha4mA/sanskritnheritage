@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Global Programs — Sanskrit programs in the Americas, Europe, South East Asia, Africa, and Australia.">
+  <meta name="theme-color" content="#C8520A">
+  <title>Global Programs — Sanskrit Knowledge Ecosystem</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+  
+  <!-- Leaflet Map CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>संस्कृति</text></svg>">
+</head>
+<body>
+<nav>
+  <div class="nav-logo">
+    <span class="devanagari">संस्कृति</span>
+    <span class="roman">Sanskriti</span>
+  </div>
+  <button class="nav-toggle" aria-label="Toggle navigation menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="indian-institutions.html">Indian Institutions</a></li>
+    <li><a href="global-programs.html" class="active">Global Programs</a></li>
+    <li><a href="learning-systems.html">Learning Systems</a></li>
+    <li><a href="libraries-research.html">Libraries & Research</a></li>
+    <li><a href="awards-funding.html">Awards & Funding</a></li>
+    <li><a href="methodology.html">Methodology</a></li>
+  </ul>
+</nav>
+
+<section class="page-hero" style="padding: 10rem 4rem 4rem; background: var(--cream);">
+  <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+    <p class="section-eyebrow">Topics 3, 4, 5, 6</p>
+    <h1 class="section-title">Global Programs</h1>
+    <p style="max-width: 60ch; margin: 1.5rem auto 0; color: var(--earth-light);">An interactive map of Sanskrit teaching and research programs across the Americas, Europe, South East Asia, Africa, and Australia.</p>
+  </div>
+</section>
+
+<main style="padding: 4rem;">
+  <section style="max-width: 1200px; margin: 0 auto; width: 100%;">
+    <!-- The Full-Width Map Container -->
+    <div id="institutions-map" class="map-container-full" data-region="global"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="dev">संस्कृति</span>
+      <span class="tagline">Sanskriti</span>
+      <p>A living archive dedicated to preserving, exploring, and celebrating Sanskrit — the ancient language of Hindu, Buddhist, and Jain traditions, and a bridge to understanding our shared heritage.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="indian-institutions.html">Indian Institutions</a></li>
+        <li><a href="global-programs.html">Global Programs</a></li>
+        <li><a href="learning-systems.html">Learning Systems</a></li>
+        <li><a href="libraries-research.html">Libraries & Research</a></li>
+        <li><a href="awards-funding.html">Awards & Funding</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="grammar.html">Panini's System</a></li>
+        <li><a href="grammar.html#sandhi">Sandhi Rules</a></li>
+        <li><a href="dictionary.html">Dictionary</a></li>
+        <li><a href="scripture.html">Vedic Texts</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Sanskriti Archive. All rights reserved.</p>
+    <span class="dev-line">संस्कृति नित्यं जीवन्तम्</span>
+  </div>
+</footer>
+
+<script src="../js/navigation.js"></script>
+<script src="../js/map-controller.js"></script>
+</body>
+</html>
